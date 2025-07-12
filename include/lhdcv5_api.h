@@ -84,7 +84,7 @@ typedef enum __LHDCV5_QUALITY__
   LHDCV5_QUALITY_HIGH5,       //1400K
   LHDCV5_QUALITY_MAX_BITRATE = LHDCV5_QUALITY_HIGH5,
   // standard adaptive mode (sync to UI)
-  LHDCV5_QUALITY_AUTO,
+  LHDCV5_QUALITY_AUTO = 9,
   // end of standard (not sync to UI)
   LHDCV5_QUALITY_UNLIMIT,
 
